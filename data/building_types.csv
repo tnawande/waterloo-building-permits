@@ -1,0 +1,128 @@
+building_code,name,housing_type
+10,Single Detached Dwelling,House
+30,Semi-Detached Dwelling,House
+50,Townhouse/Row House,Townhouse
+90,Duplex Dwelling,Duplex/triplex
+100,Triplex Dwelling,Duplex/triplex
+105,Terrace Units,Townhouse
+120,Multi-Unit Dwelling,Apartment
+125,Residential to Multi Use,
+130,Portables,
+135,Back Flow Prevention Device,
+150,Attached Garage,
+158,Roof Stucture/Open Air Shelter,
+160,Detached Garage,
+170,Attached Carport,
+180,Detached Carport,
+201,Accessory Structure,
+205,Boarding/Rooming/Lodging House,
+230,Apartment,Apartment
+240,Boarding House,
+273,Group Home,
+355,Coach/Garden House,
+360,Deck (with or without roof),
+365,Detached House (1 or 2 Units),House
+370,Detached House Infill (1 or 2 Units),House
+375,Multi-Unit Dwelling (3 to 9 Units),Apartment
+380,Multi-Unit Dwelling (10+ Units),Apartment
+385,Semi-Detached House (1 or 2 Units),House
+390,Semi-Detached House Infill (1 or 2 Units),House
+395,Shed/Roof,
+400,Townhouse/Row House,Townhouse
+405,Townhouse/Row House Infill,Townhouse
+430,Manufacturing Building,
+435,Vehicle Sales & Repair,
+450,Maintenance Building (incl. Hanger),
+460,Storage Building (warehouse),
+480,Utility Building,
+485,Office Building,
+495,Parking Garage,
+514,Retail/WholeSale Store,
+515,Business and Personal Services (Group D),
+520,Commercial Office Building,
+522,Commercial Office Complex,
+525,Shed,
+530,Hotel,
+531,Hotel/Motel,
+533,Bed & Breakfast,
+534,Other accommodations,
+536,Convention centre,
+540,"Restaurant, bar (> 30 people)",
+545,"Restaurant, bar (< 30 people)",
+550,Theatre and performing art centre,
+560,Indoor recreational building,
+562,Outdoor recreational building,
+570,Motor vehicle show room (new & used),
+572,"Gas station, repair garage & specialties",
+590,"Special (Incl. Undertaking, crematorium)",
+610,Government buildings,
+611,Government Administrative Buildings,
+612,"Other Gov't buildings (police, fire, etc",
+613,Research Centre,
+620,Elementary School,
+622,Secondary School,
+624,Post-Secondary Institution/College,
+626,University,
+660,Religious building,
+670,Child Care Facility,
+671,Garden Centre,
+672,Tent,
+677,Grease Hood,
+678,Spray Booth,
+679,Dust Collector,
+680,Non-Residential HVAC,
+682,Residential,
+683,Non-Residential,
+688,Outdoor Patio,
+690,Garage/Carport,
+691,Site Services/Septic,
+999,Pool,
+1001,Pool with Deck,
+1002,Deck,
+1003,Fireplace/Woodstove,
+1004,Handicapped Ramp,
+1006,Residential Care Facility,
+1007,Lodging House,
+1009,Residential Fire Alarm System,
+1010,Non-Residential Fire Alarm System,
+1011,Residential Electro-Magnetic Locks,
+1012,Non-Residential Electro-Magnetic Locks,
+1015,Storage Building,
+1016,Care and Detention (Group B),
+1017,Mercantile (Group E),
+1023,Industrial to Assembly,
+1041,Care and Detention/Residential,Apartment
+1042,Business and Personal Services/Residential,Apartment
+1043,Mercantile/Residential,Apartment
+1044,Multi-Use (Non-Res)/Residential,Apartment
+1046,Group D/Multi-Unit Dwelling (3-9 Units),Apartment
+1047,Group E/Multi-Unit Dwelling (3-9 Units),Apartment
+1050,Group A/Multi-Unit Dwelling (3-9 Units),Apartment
+1051,Group B/Multi-Unit Dwelling (10+ Units),Apartment
+1052,Group D/Multi-Unit Dwelling (10+ Units),Apartment
+1053,Group E/Multi-Unit Dwelling (10+ Units),Apartment
+1054,Multi-Use/Multi-Unit Dwelling (10+ Units),Apartment
+1480,Site Works,
+2500,Residential to Residential+,
+2502,Industrial/Residential,Apartment
+2504,Assembly/Residential,Apartment
+2506,Residential to Residential-,
+4005,Commercial,
+4010,Industrial (Group F),
+4011,Residential Septic System,
+4012,Non-Residential Septic System,
+4025,Multi-Use,
+4026,Gov't/Institutional,
+4039,Assembly (other than schools),
+4040,Assembly (Group A),
+4041,Commercial Mall,
+4044,Residential/Commercial,Apartment
+4046,Industrial Mall,
+4047,Residential/Institutional,
+4048,Residential/Assembly,
+7000,Fascia,
+7010,Freestanding,
+7020,Ground,
+7030,Canopy/Marquee,
+7050,Projecting,
+8110,Farm Building (Group G),

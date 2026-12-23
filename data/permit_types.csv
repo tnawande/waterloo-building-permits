@@ -1,0 +1,38 @@
+permit_type,name
+AC,Residential Accessory (Multi or Other)
+AP,Assembly Building
+AS,Air Supported/Engineered Structure
+CB,Commercial Building
+CN,Conditional Building Permit
+CO,Conversion
+CP,Conditional Permit
+CU,Change of Use Permit
+DC,Deconversion
+DE,Residential Demolition
+EL,Electrical
+FM,Farm Building
+GB,Gov't/Institutional Building
+GR,Garden Centre/Tent
+HV,Mechanical
+IB,Industrial Building
+MG,Residential Garage/Carport -multi
+MS,Non-Residential Alteration
+MU,Multi Use Building
+MX,Mixed Use Building Permit
+ND,Non-Residential Demolition
+NR,Non Residential Building Permit
+PMX,New - Mixed Use Building Permit
+PNR,New - Non Residential Building Permit
+PO,Portables
+PR,Permit Revision
+PRE,New - Residential Building Permit
+RA,Residential Accessory
+RB,Repeat Residential Building (multi)
+RD,Residential Building
+RE,Residential Building Permit
+RG,Residential Garage/Carport
+RM,Residential Building (multi)
+RO,Residential Building (other)
+RR,Repeat Residential Building
+SP,Sign Permits
+SS,Septic System
