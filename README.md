@@ -17,7 +17,7 @@ An analysis of 33,622 City of Waterloo building permits from 1999 to December 20
 | When do permits get issued? | 63% of pool and deck permits come between May and August, compared to 39% for interior work. | [5](queries/5_seasonality.sql) |
 | What does a new house cost to build? | The median construction value rose from $105,000 in 1999 to about $590,000 in 2026, not adjusted for inflation. | [6](queries/6_house_cost.sql) |
 
-Full results are in [`results/`](results).
+Full results are in [`results/`](results). The chart and its numbers are in [`housing_mix.xlsx`](results/housing_mix.xlsx).
 
 ## Cleaning the data
 
@@ -44,12 +44,11 @@ SQL used: joins, CTEs, a view, `CASE` pivots, and window functions (`LAG`, `RANK
 
 ## Run it
 
-Needs Python 3. Only the chart needs a package (`pip install matplotlib`).
+Needs Python 3 and nothing else.
 
 ```
 python3 build_db.py       # data/*.csv -> permits.db
 python3 run_queries.py    # prints each answer and saves it to results/
-python3 chart.py          # redraws the chart
 ```
 
 To refresh the data, download the CSV from the [city's portal](https://data.waterloo.ca/datasets/city-of-waterloo-building-permits) and run `python3 clean.py path/to/file.csv` first.
