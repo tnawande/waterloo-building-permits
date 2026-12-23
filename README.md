@@ -1,6 +1,6 @@
 # What Waterloo builds: 28 years of building permits in SQL
 
-An analysis of 33,622 City of Waterloo building permits from 1999 to December 2026, using SQLite and Python.
+An analysis of 33,622 City of Waterloo building permits up to December 2026, using SQLite and Python. All but one were issued in 1999 or later.
 
 **Main finding:** houses went from 62% of new homes in 1999-2004 to 8% since 2020. Apartments went from 22% to 85%.
 
@@ -30,7 +30,7 @@ The raw file had 33,711 rows. `clean.py` removes 89 and fixes others:
 
 - **87 fake permits.** City staff test their permit software in the live system, and the tests get published. Descriptions include "TEST PERMIT ONLY" and "sfsf". Left in, they would add 512 fake homes to 2026, on top of 761 real ones.
 - **1 typo worth $2.8 billion.** A 1999 foundation permit was entered as $2,835,000,000, more than every other permit from 1999 to 2006 combined. Its value is set to NULL.
-- **Missing addresses that look real.** 994 permits with no known address are all filed under 715 Conservation Dr. Those are set to NULL so the street doesn't look like a hotspot.
+- **Missing addresses that look real.** 986 permits with no known address are all filed under 715 Conservation Dr. Those are set to NULL so the street doesn't look like a hotspot.
 - **Zeros that mean "unknown".** A construction value of $0 is set to NULL so it doesn't drag down the medians.
 - 1 duplicate and 1 permit with no date are removed.
 
