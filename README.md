@@ -4,7 +4,7 @@ An analysis of 33,622 City of Waterloo building permits from 1999 to December 20
 
 **Main finding:** houses went from 62% of new homes in 1999-2004 to 8% since 2020. Apartments went from 22% to 85%.
 
-![New homes per year by type](results/housing_mix.png)
+![New homes in Waterloo by type](results/new_homes_by_type.png)
 
 ## Findings
 
@@ -17,7 +17,7 @@ An analysis of 33,622 City of Waterloo building permits from 1999 to December 20
 | When do permits get issued? | 63% of pool and deck permits come between May and August, compared to 39% for interior work. | [5](queries/5_seasonality.sql) |
 | What does a new house cost to build? | The median construction value rose from $105,000 in 1999 to about $590,000 in 2026, not adjusted for inflation. | [6](queries/6_house_cost.sql) |
 
-Full results are in [`results/`](results). The chart and its numbers are in [`housing_mix.xlsx`](results/housing_mix.xlsx).
+Full results are in [`results/`](results). The chart and its numbers are in [`new_homes_by_type.xlsx`](results/new_homes_by_type.xlsx).
 
 ## Cleaning the data
 
