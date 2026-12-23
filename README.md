@@ -19,6 +19,11 @@ An analysis of 33,622 City of Waterloo building permits from 1999 to December 20
 
 Full results are in [`results/`](results). The chart and its numbers are in [`new_homes_by_type.xlsx`](results/new_homes_by_type.xlsx).
 
+## Dashboard and Excel version
+
+- [Interactive Tableau dashboard](https://public.tableau.com/app/profile/tanishk.nawander/viz/WhatWaterlooBuilds1999-2026/WhatWaterlooBuilds1999-2026): a map of new homes with a known address, homes by year, and the top 10 streets. Click a year to filter the rest.
+- [Excel workbook](results/waterloo_permits_analysis.xlsx): the same data with XLOOKUP and PivotTables. The totals match the SQL results.
+
 ## Cleaning the data
 
 The raw file had 33,711 rows. `clean.py` removes 89 and fixes others:
